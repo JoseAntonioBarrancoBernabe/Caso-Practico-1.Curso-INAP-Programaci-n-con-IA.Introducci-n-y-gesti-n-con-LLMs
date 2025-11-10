@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Profesional - José Antonio Barranco</title>
+    <!-- Carga de Tailwind CSS para un diseño moderno y responsivo --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuramos el scroll suave para los enlaces de navegación */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Definimos la fuente Inter y un esquema de color profesional */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Fondo institucional claro */
+            color: #1e293b; /* Texto principal azul oscuro */
+        }
+        /* Estilo para simular una "diapositiva" a pantalla completa en escritorio */
+        .slide {
+            min-height: calc(100vh - 6rem); /* Altura mínima de la vista - altura del header */
+            padding-top: 6rem; /* Espacio para el header fijo */
+        }
+        /* Estilos para las tarjetas de información clave */
+        .info-card {
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            border-radius: 0.75rem; /* rounded-xl */
+            transition: all 0.3s ease;
+            border-left: 5px solid #1e40af; /* Borde de acento azul */
+        }
+        .info-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER Y NAVEGACIÓN (Fixed) --><header class="sticky top-0 z-50 bg-white shadow-lg h-24 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
+            <!-- Logo/Nombre --><a href="#presentacion" class="text-3xl font-extrabold text-blue-800 tracking-tight">
+                José Antonio Barranco
+            </a>
+            <!-- Enlaces de Navegación --><nav class="hidden md:flex space-x-8">
+                <a href="#presentacion" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Presentación</a>
+                <a href="#trayectoria" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Trayectoria Oficial</a>
+                <a href="#foco" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Formación & Foco</a>
+                <a href="#contacto" class="text-white bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg font-semibold transition duration-300">Contacto</a>
+            </nav>
+            <!-- Menú móvil (Simple) --><button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-blue-700 focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menú móvil desplegable (oculto por defecto) --><div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl pb-4">
+        <nav class="flex flex-col space-y-2 px-4">
+            <a href="#presentacion" class="text-gray-700 hover:text-blue-700 py-2 transition duration-300 border-b border-gray-100">Presentación</a>
+            <a href="#trayectoria" class="text-gray-700 hover:text-blue-700 py-2 transition duration-300 border-b border-gray-100">Trayectoria Oficial</a>
+            <a href="#foco" class="text-gray-700 hover:text-blue-700 py-2 transition duration-300 border-b border-gray-100">Formación & Foco</a>
+            <a href="#contacto" class="text-blue-600 hover:text-blue-700 py-2 transition duration-300">Contacto</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- 2. DIAPOSITIVA 1: PRESENTACIÓN PERSONAL (Nombre, Puesto, Organismo) --><section id="presentacion" class="slide flex items-center justify-center py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-5xl font-extrabold text-center mb-16 text-blue-900">Presentación Personal</h2>
+                
+                <div class="flex flex-col md:flex-row items-center justify-between space-y-10 md:space-y-0 md:space-x-12">
+                    
+                    <!-- Columna de Imagen -->
+                    <div class="md:w-1/3 flex justify-center">
+                        <img
+                            src="foto0_jabb.jpg"
+                            alt="Foto de perfil de José Antonio Barranco"
+                            class="w-72 h-72 rounded-xl object-cover shadow-2xl border-4 border-blue-100"
+                            onerror="this.onerror=null; this.src='https://placehold.co/300x300/1e40af/ffffff?text=FOTO+NO+CARGADA';"
+                        />
+                    </div>
+
+                    <!-- Columna de Datos Clave --><div class="md:w-2/3 space-y-6">
+                        <h1 class="text-4xl sm:text-5xl font-bold leading-tight text-gray-800">
+                            José Antonio Barranco Bernabé
+                        </h1>
+                        
+                        <div class="space-y-4">
+                            <!-- Puesto Actual --><div class="flex items-start">
+                                <span class="text-3xl text-blue-600 mr-4">★</span>
+                                <div>
+                                    <p class="text-lg font-semibold text-gray-700">Puesto Actual</p>
+                                    <p class="text-2xl font-bold text-blue-700">Jefe de Subunidad OTAN</p>
+                                </div>
+                            </div>
+                            <!-- Organismo --><div class="flex items-start">
+                                <span class="text-3xl text-blue-600 mr-4">🏢</span>
+                                <div>
+                                    <p class="text-lg font-semibold text-gray-700">Organismo Público</p>
+                                    <p class="text-xl text-gray-800 font-medium">CESTIC - Centro de Sistemas y Tecnologías de la Información y Comunicaciones</p>
+                                </div>
+                            </div>
+                            <!-- El enlace de LinkedIn ha sido quitado de esta sección. --></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. DIAPOSITIVA 2: CUERPO, ANTIGÜEDAD Y ORGANISMO SUPERIOR --><section id="trayectoria" class="slide flex items-center justify-center py-20 bg-gray-50 border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Cuerpo y Adscripción Oficial</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Tarjeta 1: Título de Funcionario --><div class="info-card p-6 bg-white shadow-xl hover:shadow-2xl">
+                        <div class="text-4xl text-blue-600 mb-3">🎖️</div>
+                        <h3 class="text-lg font-bold uppercase text-gray-500 mb-1">Cuerpo</h3>
+                        <p class="text-xl font-extrabold text-gray-800 leading-snug">
+                            Funcionario A2 del Cuerpo de Gestión de Sistemas e Informática del Estado
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 2: Antigüedad --><div class="info-card p-6 bg-white shadow-xl hover:shadow-2xl">
+                        <div class="text-4xl text-blue-600 mb-3">🗓️</div>
+                        <h3 class="text-lg font-bold uppercase text-gray-500 mb-1">Antigüedad en el Cuerpo</h3>
+                        <p class="text-5xl font-extrabold text-blue-700">7</p>
+                        <p class="text-2xl font-semibold text-gray-700">años</p>
+                    </div>
+
+                    <!-- Tarjeta 3: Organismo Superior --><div class="info-card p-6 bg-white shadow-xl hover:shadow-2xl">
+                        <div class="text-4xl text-blue-600 mb-3">🏛️</div>
+                        <h3 class="text-lg font-bold uppercase text-gray-500 mb-1">Organismo Superior de Adscripción</h3>
+                        <p class="text-2xl font-extrabold text-gray-800 leading-snug">
+                            Ministerio de Defensa
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. DIAPOSITIVA 3: EXPERIENCIA CLAVE Y FORMACIÓN OFICIAL --><section id="foco" class="slide flex items-center justify-center py-20 bg-white border-t border-gray-200">
+             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Foco Profesional y Formación</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    
+                    <!-- Columna de Experiencia Clave --><div class="p-8 border border-blue-200 rounded-xl bg-blue-50/50 shadow-lg">
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 flex items-center">
+                            <span class="text-4xl mr-3">💡</span> Experiencia Clave
+                        </h3>
+                        <!-- Párrafo introductorio simplificado y sin negritas, para dar paso a la lista -->
+                        <p class="text-xl text-gray-700 leading-relaxed font-medium">
+                            Mi experiencia profesional se desarrolla en la Oficina Técnica de la Subdirección General de Transformación Digital.
+                        </p>
+                        <!-- Los 2 puntos clave solicitados: desglose del anterior primer bullet y eliminación del segundo. -->
+                        <ul class="mt-4 space-y-2 text-gray-600 list-inside list-disc">
+                            <li>Soporte a la definición de arquitecturas</li>
+                            <li>Soporte al mantenimiento y evolución de proyectos de Sistemas de Información del Ministerio de Defensa</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contenedor para Formación Oficial y Otra Formación (unificados en la columna derecha) -->
+                    <div class="space-y-8">
+                        
+                        <!-- Formación Oficial -->
+                        <div class="p-8 border border-green-200 rounded-xl bg-green-50/50 shadow-lg">
+                            <h3 class="text-3xl font-bold text-green-800 mb-4 flex items-center">
+                                <span class="text-4xl mr-3">🎓</span> Formación Oficial
+                            </h3>
+                            <ul class="space-y-4 text-gray-700 text-lg">
+                                <li class="border-b pb-2 border-green-200">
+                                    <span class="font-semibold text-gray-800">Master en Data Science</span>
+                                    <br><span class="text-sm">por la UOC (Universitat Oberta de Catalunya)</span>
+                                </li>
+                                <li class="border-b pb-2 border-green-200">
+                                    <span class="font-semibold text-gray-800">Ingeniero Técnico en Informática de Gestión</span>
+                                    <br><span class="text-sm">por la UNED (Universidad Nacional de Educación a Distancia)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Otra Formación e Intereses -->
+                        <div class="p-8 border border-yellow-200 rounded-xl bg-yellow-50/50 shadow-lg">
+                            <h3 class="text-3xl font-bold text-yellow-800 mb-4 flex items-center">
+                                <span class="text-4xl mr-3">✨</span> Otra formación e intereses
+                            </h3>
+                            <ul class="space-y-3 text-gray-700 text-lg mb-4">
+                                <li>
+                                    <span class="font-medium text-gray-800">Curso Ingeniería de Agentes de IA</span>
+                                    <br><span class="text-sm">2025. Udemy</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium text-gray-800">Curso de Ingeniería de LLM: Domina IA, Modelos de Lenguaje y Agentes</span>
+                                    <br><span class="text-sm">2025. Udemy</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium text-gray-800">Cursos de Tableau en Data Science</span>
+                                    <br><span class="text-sm">2022. Udemy</span>
+                                </li>
+                            </ul>
+                            <p class="text-base text-gray-600 mt-4 border-t pt-3 border-yellow-200">
+                                <span class="font-semibold text-gray-800">Objetivo:</span> Seguir creciendo como funcionario TIC de la Administración Pública.
+                                <br><span class="font-semibold text-gray-800">Intereses:</span> Análisis de Datos e IA Generativa.
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SECCIÓN CONTACTO --><section id="contacto" class="py-16 sm:py-24 bg-gray-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-4 text-white">Contacto</h2>
+                <div class="h-1 w-20 bg-blue-500 mx-auto rounded-full mb-12"></div>
+
+                <div class="flex justify-center">
+
+                    <!-- LinkedIn (Contacto Principal) --><a href="https://www.linkedin.com/in/jos%C3%A9-antonio-barranco-bernab%C3%A9-13751317/" target="_blank" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full text-xl font-semibold shadow-2xl transition duration-300 transform hover:scale-105">
+                        <svg class="w-7 h-7 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.328-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        LinkedIn de José Antonio Barranco
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. FOOTER --><footer class="bg-gray-900 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="mb-1 text-sm text-gray-400">Presentación Profesional | Cuerpo de Gestión de Sistemas e Informática del Estado</p>
+            <p class="text-xs text-gray-500">&copy; 2025 José Antonio Barranco. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript para manejar la apertura y cierre del menú móvil.
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuLinks = mobileMenu.querySelectorAll('a');
+
+            // Toggle del menú
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Cierra el menú al hacer clic en un enlace (para dispositivos móviles)
+            menuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    // Espera un momento para que el scroll se active antes de ocultar
+                    setTimeout(() => {
+                        mobileMenu.classList.add('hidden');
+                    }, 300);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
